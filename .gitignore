@@ -1,0 +1,7 @@
+*.kra
+*.kra~
+*.png~
+*.autosave.kra
+*.autosave.kra~
+.DS_Store
+.vscode/

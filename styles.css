@@ -9,4 +9,107 @@
   width: 100%;
   height: 100%;
   inset: 0;
+  pointer-events: none;
+}
+
+.shelf {
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.room:has(.hitbox-shelf:hover) .shelf, .room:has(.hitbox-shelf:focus-visible) .shelf {
+  filter: drop-shadow(0 10px 14px rgba(0, 0, 0, 0.35));
+  transform: translateY(-8px);
+}
+
+
+.hitbox-shelf {
+  position: absolute;
+  top: 11%;
+  left: 15%;
+  width: 40%;
+  height: 40.5%;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+}
+
+.hitbox-essays {
+  position: absolute;
+  top: 65%;
+  left: 4%;
+  width: 15%;
+  height: 30%;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+}
+
+.essays {
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.room:has(.hitbox-essays:hover) .essays, .room:has(.hitbox-essays:focus-visible) .essays {
+  filter: drop-shadow(0 10px 14px rgba(0, 0, 0, 0.35));
+  transform: translateY(-8px);
+}
+
+.hitbox-posters {
+  position: absolute;
+  top: 6.8%;
+  left: 71%;
+  width: 23%;
+  height: 48%;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+}
+
+.posters {
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.room:has(.hitbox-posters:hover) .posters, .room:has(.hitbox-posters:focus-visible) .posters {
+  filter: drop-shadow(0 10px 14px rgba(0, 0, 0, 0.35));
+  transform: translateY(-8px);
+}
+
+
+.hitbox-record {
+  position: absolute;
+  top: 61%;
+  left: 40%;
+  width: 11%;
+  height: 13%;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+}
+
+.record {
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.room:has(.hitbox-record:hover) .record, .room:has(.hitbox-record:focus-visible) .record {
+  filter: drop-shadow(0 10px 14px rgba(0, 0, 0, 0.35));
+  transform: translateY(-8px);
+}
+
+.hitbox-laptop {
+  position: absolute;
+  top: 53%;
+  left: 52%;
+  width: 13%;
+  height: 20%;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+}
+
+.laptop {
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.room:has(.hitbox-laptop:hover) .laptop, .room:has(.hitbox-laptop:focus-visible) .laptop {
+  filter: drop-shadow(0 10px 14px rgba(0, 0, 0, 0.35));
+  transform: translateY(-8px);
 }
