@@ -4,25 +4,35 @@
         <title>TheReadingRoom</title>
         <link rel="stylesheet" href="styles.css">
         <script src="scripts.js" defer></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
     </head>
-    <div class="room">
-        <img src="images/room.png" alt="Room background" class="room-bg">
-        <img src="images/lamp.png" alt="Lamp and shadows" class="lamp">
-        <img src="images/desk.png" alt="Desk">
-        <img src="images/essays.png" alt="Essays" class="essays">
-        <button class="hitbox-essays" type="button"></button>
-        <img src="images/posters.png" alt="Posters" class="posters">
-        <button class="hitbox-posters" type="button"></button>
-        <img src="images/record.png" alt="Record player" class="record">
-        <button class="hitbox-record" type="button"></button>
-        <img src="images/laptop.png" alt="Laptop" class="laptop">
-        <button class="hitbox-laptop" type="button"></button>
-        <img src="images/shelf.png" alt="Bookshelf" class="shelf">
-        <button class="hitbox-shelf" type="button"></button>
-    </div>
-    <aside class="panel" >
-            <button aria-label="Close panel" type="button">x</button>
-            <h2>Bookshelf</h2>
-            <div id="panel-body"></div>
-    </aside>
+    <body>
+        <div class="room">
+            <img src="images/room.png" alt="Room background" class="room-bg">
+            <img src="images/lamp.png" alt="Lamp and shadows" class="lamp">
+            <img src="images/desk.png" alt="Desk">
+            <img src="images/essays.png" alt="Essays" class="essays">
+            <button class="hitbox-essays" type="button"></button>
+            <img src="images/posters.png" alt="Posters" class="posters">
+            <button class="hitbox-posters" type="button"></button>
+            <img src="images/record.png" alt="Record player" class="record">
+            <button class="hitbox-record" type="button"></button>
+            <img src="images/laptop.png" alt="Laptop" class="laptop">
+            <button class="hitbox-laptop" type="button"></button>
+            <img src="images/shelf.png" alt="Bookshelf" class="shelf">
+            <button class="hitbox-shelf" type="button"></button>
+        </div>
+        <aside class="panel" >
+                <button aria-label="Close panel" type="button" class="close-btn">×</button>
+                <h2>Bookshelf</h2>
+                <div id="panel-body"></div>
+        </aside>
+        <aside class="panel detail-panel" id="book-detail" aria-label="Book Details">
+            <button class="close-btn" type="button" aria-label="Close book detail">×</button>
+            <h2 id="book-title"></h2>
+            <div id="book-body"></div>
+        </aside>
+    </body>
 </html>
