@@ -191,18 +191,42 @@ body {
   transition: transform 0.2s ease, filter 0.2s ease;
 }
 
+.media-card {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.media-card img {
+  width: 100%;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+  margin-bottom: 8px;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.media-card:hover img{
+  transform: translateY(-4px);
+  filter: drop-shadow(0 8px 12px rgba(0, 0, 0,0.4));
+}
+
 .book-card:hover img{
   transform: translateY(-4px);
   filter: drop-shadow(0 8px 12px rgba(0, 0, 0,0.4));
 }
 
 
-.book-card h3{
+.book-card h3, .media-card h3{
   font-size: 1rem;
   margin: 0 0 2px;
 }
 
-.book-card p{
+.book-card p, .media-card p{
   font-size: 0.8rem;
   opacity: 0.7;
   margin: 0;
@@ -235,4 +259,8 @@ body {
 
 .detail-meta p{
   margin: 0 0 8px;
+}
+
+#book-body.is-record img {
+  aspect-ratio: 1 / 1;
 }
